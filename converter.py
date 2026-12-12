@@ -16,11 +16,11 @@ def celsius_vers_fahrenheit(celsius):
     return celsius * 9 / 5 + 32
 
 def m_vers_cm(m):
-    """Convert metres to centimetre"""
+    """Convert metres to centimetre """
     return m*100
 
 if __name__ == "__main__":
     print("2.5 km =", km_vers_m(2.5), "m")
     print("1200 m =", m_vers_km(1200), "km")
     print("20 °C =", celsius_vers_fahrenheit(20), "°F")
-    print(f"10m = {m_vers_cm(10)}cm")
+    print(f"10m = {m_vers_cm(10)}cm") # Ajout ici
